@@ -11,3 +11,7 @@ The path is based on Kubernetes configuration and pod evidence. Application-leve
 ## Live kind demo
 
 Run the [kind demo](Install-and-run) and open the path for the Python workload named `instrumented` in `otel-demo`. It uses the `demo` Instrumentation and the `demo-collector` Service on port 4318.
+
+![Headlamp showing the demo workload, Instrumentation, collector Service, and configured pipeline](https://raw.githubusercontent.com/wiki/ahmershahdev/headlamp-otel-plugin/assets/troubleshooting.png)
+
+The screenshot comes from the [verified kind and Chrome run](https://github.com/ahmershahdev/headlamp-otel-plugin/actions/runs/47823313546).
