@@ -2,8 +2,8 @@ Welcome to the headlamp-otel-plugin wiki!
 
 This Headlamp extension gives platform engineers a read-only view of how the OpenTelemetry Operator is configured in Kubernetes. It shows how each configured signal pipeline moves through receivers, processors, and exporters. It also shows which workloads requested auto-instrumentation, which configuration they reference, and whether the Operator's injection is visible on their pods.
 
-* link:Install-and-run[Install and run the demo]
-* link:Inspect-telemetry-resources[Inspect telemetry resources]
-* link:Troubleshoot-and-develop[Troubleshoot and develop]
+* link:https://github.com/ahmershahdev/headlamp-otel-plugin/wiki/Install-and-run[Install and run the demo]
+* link:https://github.com/ahmershahdev/headlamp-otel-plugin/wiki/Inspect-telemetry-resources[Inspect telemetry resources]
+* link:https://github.com/ahmershahdev/headlamp-otel-plugin/wiki/Troubleshoot-and-develop[Troubleshoot and develop]
 
 Open the link:https://github.com/ahmershahdev/headlamp-otel-plugin[project repository] for source, release assets, and contribution guidelines.
