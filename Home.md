@@ -17,4 +17,10 @@ Find where OpenTelemetry configuration needs attention in Kubernetes. Use **Open
 | [Live demo screenshots](https://github.com/ahmershahdev/headlamp-otel-plugin/wiki/Live-demo-screenshots) | See verified Headlamp views for healthy and broken configurations |
 | [Troubleshoot and develop](https://github.com/ahmershahdev/headlamp-otel-plugin/wiki/Troubleshoot-and-develop) | Fix setup issues and reproduce the read-only browser tests |
 
+## Walkthrough and write-ups
+
+The narrated walkthrough follows the verified kind demo from Cluster health through the workload path to the collector pipelines. The article reproduces a Service with no ready backends. The case study explains the design and read-only tests.
+
+[Portfolio project](https://ahmershah.dev/projects/headlamp-otel-plugin) · [Watch the walkthrough (1:30)](https://ahmershah.dev/projects/headlamp-otel-plugin/walkthrough-720.mp4) · [Troubleshooting article](https://ahmershah.dev/blogs/otlp-service-with-no-ready-backends) · [Engineering case study](https://ahmershah.dev/blogs/headlamp-otel-plugin-case-study)
+
 [Source repository](https://github.com/ahmershahdev/headlamp-otel-plugin) · [Artifact Hub](https://artifacthub.io/packages/headlamp/headlamp-otel-plugin/headlamp-otel-plugin) · [Owner website](https://ahmershah.dev) · [support@ahmershah.dev](mailto:support@ahmershah.dev)
