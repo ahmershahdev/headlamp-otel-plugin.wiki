@@ -1,21 +1,33 @@
-# Live demo screenshots
+These captures came from Chrome running the Headlamp v0.46.0 demo with OpenTelemetry Operator v0.164.0 on kind. The tests used the `otel-demo-reader` identity. All five journeys passed in three browser contexts. [GitHub Actions run](https://github.com/ahmershahdev/headlamp-otel-plugin/actions/runs/48066201980) · [Report and original screenshots](https://github.com/ahmershahdev/headlamp-otel-plugin/actions/runs/48066201980/artifacts/16169307987)
 
-These views were captured in Chrome against Headlamp 0.46.0 and a kind cluster running the OpenTelemetry Operator. The [verification run](https://github.com/ahmershahdev/headlamp-otel-plugin/actions/runs/47813883511) contains the screenshots and execution logs.
+## Cluster health
 
-## Collectors
+The **No ready backends** filter selects the incident in `otel-demo-incidents`. **Open path** opens the affected workload and keeps the selection on reload.
 
-Two collector workloads are ready. The deployment receives OTLP data, and the StatefulSet uses a target allocator.
+![Cluster health with cluster, namespace, and issue filters](https://raw.githubusercontent.com/ahmershahdev/headlamp-otel-plugin/main/assets/screenshots/cluster-health.png)
 
-![Collector list with both workloads ready](https://raw.githubusercontent.com/wiki/ahmershahdev/headlamp-otel-plugin/assets/collectors.png)
+## Per-signal workload path
 
-## Pipelines
+The demo workload reports Python injection evidence. Traces and metrics target `demo-collector:4318` from the pod environment. OTLP logs are disabled.
 
-The `demo` collector shows its metrics and traces paths. Traces run through the batch processor.
+![Workload path showing Instrumentation and separate traces, metrics, and logs destinations](https://raw.githubusercontent.com/ahmershahdev/headlamp-otel-plugin/main/assets/screenshots/troubleshooting.png)
 
-![Live traces and metrics pipeline graph](https://raw.githubusercontent.com/wiki/ahmershahdev/headlamp-otel-plugin/assets/pipelines.png)
+## Missing ready backends
+
+The workload path shows `empty-collector:4318` for all three signals. Cluster health reports zero ready EndpointSlice backends for that Service.
+
+![Workload path showing all three OTLP signals targeting the empty collector Service](https://raw.githubusercontent.com/ahmershahdev/headlamp-otel-plugin/main/assets/screenshots/incident-backends.png)
+
+## Collector list and pipelines
+
+The demo includes an OTLP collector and a Prometheus collector configured for target allocation. The traces pipeline passes through a batch processor.
+
+![Collector list showing the demo and scrape collectors](https://raw.githubusercontent.com/ahmershahdev/headlamp-otel-plugin/main/assets/screenshots/collectors.png)
+
+![Collector detail showing the traces and metrics pipelines](https://raw.githubusercontent.com/ahmershahdev/headlamp-otel-plugin/main/assets/screenshots/pipelines.png)
 
 ## Workload map
 
-The Python deployment references the demo Instrumentation and has injection evidence on its running pod.
+The map lists visible workloads with the requested language, Instrumentation, and observed injection evidence.
 
-![Workload map showing Python injection evidence](https://raw.githubusercontent.com/wiki/ahmershahdev/headlamp-otel-plugin/assets/workloads.png)
+![Workload map with the healthy Python workload and incident fixtures](https://raw.githubusercontent.com/ahmershahdev/headlamp-otel-plugin/main/assets/screenshots/workloads.png)
