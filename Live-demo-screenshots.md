@@ -31,3 +31,5 @@ The demo includes an OTLP collector and a Prometheus collector configured for ta
 The map lists visible workloads with the requested language, Instrumentation, and observed injection evidence.
 
 ![Workload map with the healthy Python workload and incident fixtures](https://raw.githubusercontent.com/ahmershahdev/headlamp-otel-plugin/main/assets/screenshots/workloads.png)
+
+[Watch the narrated walkthrough](https://ahmershah.dev/projects/headlamp-otel-plugin/walkthrough-720.mp4)
